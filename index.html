@@ -29,8 +29,20 @@
         <button id="orientation-action" class="orientation-action" type="button">Rotate &amp; Fullscreen</button>
       </div>
     </div>
+    <div id="online-panel" class="online-panel" role="dialog" aria-modal="true" aria-labelledby="online-title" hidden>
+      <div class="online-card">
+        <h2 id="online-title">Online Match</h2>
+        <p id="online-message"></p>
+        <div id="online-share-row" class="online-share-row" hidden>
+          <input id="online-invite-url" type="text" readonly aria-label="Online match invite link">
+          <button id="online-copy-button" class="online-button" type="button">Copy Invite Link</button>
+        </div>
+        <button id="online-cancel-button" class="online-cancel-button" type="button">Cancel</button>
+      </div>
+    </div>
   </div>
   <script type="module" src="src/orientation.js"></script>
+  <script type="module" src="src/online.js"></script>
   <script type="module" src="dist/bundle.js"></script>
 </body>
 </html>

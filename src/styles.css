@@ -98,6 +98,88 @@ html, body {
   display: none;
 }
 
+.online-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(9, 13, 26, 0.94);
+}
+
+.online-panel[hidden],
+.online-share-row[hidden] {
+  display: none;
+}
+
+.online-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  width: min(440px, 100%);
+  padding: 24px;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--accent-gold);
+  background: var(--panel-solid);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.online-card h2,
+.online-card p {
+  margin: 0;
+}
+
+.online-card h2 {
+  color: var(--accent-gold);
+  font-size: 24px;
+}
+
+.online-card p {
+  color: var(--text-main);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.online-share-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.online-share-row input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--border-light);
+  background: #090d1a;
+  color: var(--text-main);
+  font: 14px 'ChakraPetch', sans-serif;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.online-button,
+.online-cancel-button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--accent-gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.online-button {
+  background: linear-gradient(135deg, #facc15, #f97316);
+  color: #090d1a;
+}
+
+.online-cancel-button {
+  border-color: var(--border-light);
+  background: rgba(148, 163, 184, 0.12);
+}
+
 button {
   font-family: 'ChakraPetch', sans-serif;
   cursor: pointer;
