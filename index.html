@@ -25,10 +25,12 @@
     <div id="orientation-prompt" role="status" aria-live="polite">
       <div class="orientation-prompt-card">
         <span class="orientation-icon" aria-hidden="true"></span>
-        <p>Please turn on rotation mode for a better experience</p>
+        <p id="orientation-message">Please turn on rotation mode for a better experience</p>
+        <button id="orientation-action" class="orientation-action" type="button">Rotate &amp; Fullscreen</button>
       </div>
     </div>
   </div>
+  <script type="module" src="src/orientation.js"></script>
   <script type="module" src="dist/bundle.js"></script>
 </body>
 </html>

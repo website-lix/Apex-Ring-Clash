@@ -1824,6 +1824,17 @@ button:disabled {
     font-weight: 700;
     line-height: 1.4;
   }
+
+  .orientation-action {
+    min-height: 46px;
+    padding: 10px 18px;
+    border: 1px solid var(--accent-gold);
+    background: linear-gradient(135deg, #facc15, #f97316);
+    color: #090d1a;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
 }
 
 @media (max-width: 640px) and (orientation: portrait), (max-width: 520px) {
